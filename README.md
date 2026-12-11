@@ -163,7 +163,7 @@ con `APLSIIG` y la fila 2 con `YIR`. Al unirlas sale `PAHNAPLSIIGYIR`.
 ## Evidencia
 
 ![Evidencia Zigzag Conversion](img/capturas/ejercicio-54.png)
-
+![Evidencia Zigzag Conversion](img/capturas/ejercici0-54.png)
 
 
 
@@ -281,7 +281,7 @@ se lee nada y se devuelve 0.
 ## Evidencia
 
 ![Evidencia String to Integer](img/capturas/ejercicio-56.png)
-
+![Evidencia String to Integer](img/capturas/ejercici0-56.png)
 
 
 
@@ -326,7 +326,7 @@ mayor que se encuentra.
 ## Evidencia
 
 ![Evidencia Container With Most Water](img/capturas/ejercicio-57.png)
-
+![Evidencia Container With Most Water](img/capturas/ejercici0-57.png)
 
 
 
@@ -431,7 +431,7 @@ salta porque es igual al anterior.
 ## Evidencia
 
 ![Evidencia 3Sum](img/capturas/ejercicio-59.png)
-
+![Evidencia 3Sum](img/capturas/ejercici0-59.png)
 
 
 
